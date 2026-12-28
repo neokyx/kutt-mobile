@@ -1,0 +1,53 @@
+plugins {
+    id 'com.android.application'
+}
+
+def load = { File file ->
+    def props = new Properties()
+    if (file.exists()) file.withInputStream { props.load(it) }
+    props
+}
+def version = load(rootProject.file('version.properties'))
+def signing = load(rootProject.file('signing/keystore.properties'))
+
+android {
+    namespace 'io.github.neokyx.kuttmobile'
+    compileSdk 36
+
+    defaultConfig {
+        applicationId 'io.github.neokyx.kuttmobile'
+        minSdk version.minSdk as int
+        targetSdk version.targetSdk as int
+        versionCode version.versionCode as int
+        versionName version.versionName
+    }
+
+    if (signing.storeFile) {
+        signingConfigs {
+            release {
+                storeFile rootProject.file("signing/${signing.storeFile}")
+                storePassword signing.storePassword
+                keyAlias signing.keyAlias
+                keyPassword signing.storePassword
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (signing.storeFile) signingConfig signingConfigs.release
+        }
+    }
+
+    // F-Droid refuse ce bloc : il est chiffré pour Google et illisible par d'autres.
+    dependenciesInfo {
+        includeInApk = false
+        includeInBundle = false
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

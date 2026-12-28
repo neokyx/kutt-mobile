@@ -1,0 +1,1 @@
+First public release: create, edit and share links, view statistics, make QR codes and manage your own domains.

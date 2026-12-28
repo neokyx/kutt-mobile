@@ -1,0 +1,27 @@
+Kutt Mobile est un client Android pour Kutt, le raccourcisseur de liens open source. Connectez-le à votre propre serveur ou à kutt.to : dès qu'un lien court est créé, il est copié, prêt à coller où vous voulez.
+
+Créer un lien
+• Collez une adresse longue, ou envoyez-la depuis une autre app avec Partager
+• Choisissez l'adresse courte, le domaine, un mot de passe ou une durée de validité
+• Ajoutez une description pour vous y retrouver
+• Partagez le lien ou son QR code
+
+Gérer vos liens
+• Recherchez par adresse, description ou domaine
+• Changez la destination d'un lien sans changer son adresse courte
+• Consultez votre dernière liste même hors ligne
+• Ajoutez vos propres domaines
+
+Suivre les visites
+• Graphiques sur 24 heures, 7 jours, 30 jours et 12 mois
+• Sources, pays, navigateurs et systèmes des visiteurs
+
+Vos données
+• L'app ne contient ni publicité ni outil de suivi
+• Elle échange uniquement avec le serveur Kutt que vous choisissez
+• Votre clé API est chiffrée sur le téléphone, et votre mot de passe n'est pas enregistré
+
+Ce qu'il vous faut
+Un compte sur kutt.to ou sur un serveur Kutt auto-hébergé (API v2). L'app est disponible en français et en anglais, avec un thème clair et un thème sombre.
+
+Kutt Mobile est un projet indépendant. Il n'est ni édité ni approuvé par l'équipe de Kutt. Les fonctions d'administration des serveurs Kutt ne sont pas incluses.
