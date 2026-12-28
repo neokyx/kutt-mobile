@@ -2,6 +2,40 @@
 
 Client Android non officiel pour [Kutt](https://github.com/thedevs-network/kutt), le raccourcisseur de liens libre. Il fonctionne avec kutt.to et avec les serveurs auto-hébergés (API v2). Android 8 ou plus récent.
 
+## Captures d'écran
+
+| Raccourcir | Options | Visites |
+|:---:|:---:|:---:|
+| <img src="fastlane/metadata/android/fr-FR/images/phoneScreenshots/1.png" width="240" alt="Lien court créé et copié, au-dessus de la liste des liens"> | <img src="fastlane/metadata/android/fr-FR/images/phoneScreenshots/2.png" width="240" alt="Options d'un nouveau lien : adresse courte, expiration, mot de passe et description"> | <img src="fastlane/metadata/android/fr-FR/images/phoneScreenshots/3.png" width="240" alt="Graphique des visites sur 30 jours, sources et pays"> |
+
+| QR code | Connexion | Thème sombre |
+|:---:|:---:|:---:|
+| <img src="fastlane/metadata/android/fr-FR/images/phoneScreenshots/4.png" width="240" alt="QR code d'un lien court, avec un bouton pour partager l'image"> | <img src="fastlane/metadata/android/fr-FR/images/phoneScreenshots/5.png" width="240" alt="Écran de connexion avec l'adresse du serveur et la clé API"> | <img src="fastlane/metadata/android/fr-FR/images/phoneScreenshots/6.png" width="240" alt="Liste des liens en thème sombre"> |
+
+Les liens et les chiffres affichés sont fictifs.
+
+## Installer
+
+### Avec F-Droid
+
+Kutt Mobile a son propre dépôt F-Droid. Une fois ce dépôt ajouté, F-Droid propose l'app et ses mises à jour.
+
+1. Installez [F-Droid](https://f-droid.org) si vous ne l'avez pas.
+2. Sur votre téléphone, ouvrez **[neokyx.github.io/kutt-mobile](https://neokyx.github.io/kutt-mobile/)** et touchez **Ajouter le dépôt à F-Droid**.
+3. Confirmez l'ajout dans F-Droid, puis cherchez « Kutt Mobile » et installez l'app.
+
+Si le bouton ne fait rien, ajoutez le dépôt à la main : dans F-Droid, ouvrez **Paramètres**, puis **Dépôts**, touchez **+** et collez cette adresse :
+
+```
+https://neokyx.github.io/kutt-mobile/fdroid/repo?fingerprint=081016704726A5E8678AD3494B82797BBF0E3276F05ED471E01E9DB8878D0C62
+```
+
+La fin de l'adresse est l'empreinte de la clé du dépôt. Elle permet à F-Droid de vérifier que les fichiers viennent bien d'ici.
+
+### Avec l'APK
+
+Téléchargez l'APK depuis la [dernière version publiée](https://github.com/neokyx/kutt-mobile/releases/latest) et ouvrez-le. Android vous demandera d'autoriser l'installation. L'APK est le même que dans le dépôt F-Droid : vous pouvez passer de l'un à l'autre sans réinstaller.
+
 ## Ce que fait l'app
 
 - Raccourcir une adresse collée, ou envoyée depuis une autre app avec **Partager** ou depuis un texte sélectionné
