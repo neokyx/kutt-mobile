@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Kutt Mobile</string>
+    <string name="shorten">Raccourcir avec Kutt</string>
+    <string name="new_link">Nouveau lien</string>
+</resources>

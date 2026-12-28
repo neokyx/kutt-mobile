@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Pensé pour l'auto-hébergement : on accepte le HTTP simple (réseau local) et
+  les autorités de certification ajoutées par l'utilisateur dans Android.
+  L'interface affiche un avertissement quand l'adresse est en HTTP.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+</network-security-config>
