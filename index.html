@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kutt Mobile sur F-Droid</title>
+<link rel="icon" href="icon.png">
+<style>
+@font-face { font-family: Nunito; src: url(nunito.woff2) format("woff2"); font-weight: 200 1000; }
+:root { color-scheme: light dark; --ground: light-dark(#f0f4f6, #10181e); --paper: light-dark(#fff, #1a252d); --ink: light-dark(#263f4b, #dbe6ec); --soft: light-dark(#566b76, #9db0bb); --accent: light-dark(#1763c6, #7ab8ff); }
+* { box-sizing: border-box; margin: 0; }
+body { background: var(--ground); color: var(--ink); font: 1.0625rem/1.55 Nunito, system-ui, sans-serif; }
+main { max-width: 34rem; margin: 0 auto; padding: 2.5rem 1.25rem; }
+.icon { width: 72px; border-radius: 18px; }
+h1 { font-size: 2rem; line-height: 1.15; margin: 1rem 0 .5rem; }
+h2 { font-size: 1.125rem; margin-bottom: .5rem; }
+section { background: var(--paper); border-radius: 1.5rem; padding: 1.25rem; margin-top: 1rem; }
+.button { display: block; text-align: center; padding: .875rem 1.5rem; border-radius: 99px; background: linear-gradient(100deg, #1a72d9, #2f56de); color: #fff; font-weight: 750; text-decoration: none; margin: 1.25rem 0 .5rem; }
+a { color: var(--accent); }
+code { font-size: .8125rem; overflow-wrap: anywhere; }
+ol { padding-left: 1.25rem; }
+p + p { margin-top: .75rem; }
+.soft { color: var(--soft); }
+img.shot { display: block; width: 100%; max-width: 18rem; margin: 1.5rem auto 0; border-radius: 1.5rem; }
+:focus-visible { outline: 3px solid #2b8ef0; outline-offset: 3px; }
+</style>
+</head>
+<body>
+<main>
+<img class="icon" src="icon.png" alt="">
+<h1>Kutt Mobile</h1>
+<p>Client Android non officiel pour Kutt, le raccourcisseur de liens libre. Android 8 ou plus récent.</p>
+<a class="button" href="fdroidrepos://neokyx.github.io/kutt-mobile/fdroid/repo?fingerprint=081016704726A5E8678AD3494B82797BBF0E3276F05ED471E01E9DB8878D0C62">Ajouter le dépôt à F-Droid</a>
+<p class="soft">F-Droid doit déjà être installé : <a href="https://f-droid.org">f-droid.org</a>.</p>
+<section>
+<h2>Si le bouton ne fait rien</h2>
+<ol>
+<li>Dans F-Droid, ouvrez Paramètres, puis Dépôts.</li>
+<li>Touchez + et collez cette adresse :</li>
+</ol>
+<p><code>https://neokyx.github.io/kutt-mobile/fdroid/repo?fingerprint=081016704726A5E8678AD3494B82797BBF0E3276F05ED471E01E9DB8878D0C62</code></p>
+</section>
+<section lang="en">
+<h2>In English</h2>
+<p>Unofficial Android client for Kutt. Tap the button above, or add the address to F-Droid under Settings, Repositories.</p>
+</section>
+<p style="margin-top:1.25rem"><a href="https://github.com/neokyx/kutt-mobile">Code source</a></p>
+<img class="shot" src="capture.png" alt="Lien court créé et copié, au-dessus de la liste des liens">
+</main>
+</body>
+</html>

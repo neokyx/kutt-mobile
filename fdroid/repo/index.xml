@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?><fdroid><repo icon="icon.png" name="Kutt Mobile" pubkey="308204eb308202d3a00302010202081ae2349659f0e2bd300d06092a864886f70d01010c050030233121301f060355040313184b757474204d6f62696c6520462d44726f6964207265706f3020170d3236313232383233303431395a180f32303536313232303233303431395a30233121301f060355040313184b757474204d6f62696c6520462d44726f6964207265706f30820222300d06092a864886f70d01010105000382020f003082020a0282020100a431f8887e7295847ad415accdc3e6216948ee60fbb0ea4158c97b04af157154e7ee498e1adc7f5eca2d1c10229d34a38d319db90c6f138432d60a744604bec580eab6cd59b05b6cf552106dc5e1f408410ddf50a583b3b0128c27244d161353e2113b040093d0c4361323612f0dde7ce29cdb89ddcc900ecb4910912329b35937843feb9f6c0738ea5c639081b609fc4c13fb98fdc27363a449d81b576c49cc50249e168860137786c3e58592901e92f44b8da49a878321eb40aad9c79bdd5b898e902e87cbd633ba58888ce8b5d8e9b56197e3a091ba7f001089b927bc7dfd74e521ebba3c6ed98b4daab5773ffe9d6c5c5324ed0f6fadbc1b3bd47ffc6bfbddefb4180aa5b67cffe75fbc26b0c75645bbb4cb19b050c0690b689e683ac6574a0f28fcf7bbcdf961981744d4cc9b5cab401985471ed23b92914ae634d7de0d75d2beeb7694852e9a38d71894dcaf5ad3e80bbc62e93c4902bfe6fb017471d6e2f8da4e0cf26c0f77e89fb5e45ad9b0f9aaab316d509d09b21bc27a4d581d0a50cb8aa136070a412a3b661df09e37d98d1b4cfc75828c0cda5ea268f1d47d463dc625e5915db0a5aee995e12824395e449456a2751bec3fce4b342fb0f8848b9c5899631de9e87bf7b2702b52f5103458326445a70e286b5a07422395bc924f162705dc336a245ef5b57a0f925d84748caeb5f156ef145ae9d02d0e2ea336790203010001a321301f301d0603551d0e04160414d6682cbb46681355d3dda403b36a7cf9f972f355300d06092a864886f70d01010c0500038202010077f3230ca2cd3eb30a867a36db448864a92b43c5d8bb578c265555ac3b9f94c76cb40373c47787a160909e66d457c087c297a73e3f4bfc102dd79c74dab8cde13365f7450e153bdceccf88097709d16e3d73e5da7fe12e2a5a14b7016548d5499da77ff336255c89afde9bcda84711484bc478bec123dfc1de63d414a3e0cbcfbbdfbdb7cc921d83b67fed05b3ea1bef5f149493db88a94c956fc9ca4b4f78aea7e37aefca225ed0ec09a00fa6c690a9eb18968c28ae3d1b57e1b7cab59b9220d645bbfe3f66605b5153386adf17ad46d538b6a84fec44023258d824569a4ff426e55d1be6ecdf28e706334a7100bda0490189efbfc3a167d20c4c2691ca032ba957e9f54c468cbdb1fef58ac20f14d7bd57514446aada5b7fca2a46c71a6165a7918d17bd5c2e83c30de3e9949be282641c0aff793ad1fc43c3cce0c338c97010757f50da03a7ca77f9872bc554d78c7b5b5e73a0ea11a74de78209a600ba3aad4691c2f6ce2317d11b5d3411b0fc6ad45dd7aa5d673e2aa76d7838dba300d9032271c4144ef7d307a53437e73d0d40df2199f049632484b1d363558d0c949a79e12de71a77b9b0cdafd9c5a475d1a04c748384479a79ecbd4ab9b4ccd058fec248693f4dd028cd8ba9873887ffe86b4d872c8fcbf40f9d910b24d9e7b07ae831b78094c45641bcf903dc91b12e070ea5c9339c13ceb5c79a35b1dd120617a5" timestamp="1798499070" url="https://neokyx.github.io/kutt-mobile/fdroid/repo" version="20002"><description>Dépôt de Kutt Mobile, client Android non officiel pour Kutt. / Repository for Kutt Mobile, an unofficial Android client for Kutt.</description><mirror>https://raw.githubusercontent.com/neokyx/kutt-mobile/gh-pages/fdroid/repo</mirror></repo><application id="io.github.neokyx.kuttmobile"><id>io.github.neokyx.kuttmobile</id><added>2026-12-28</added><lastupdated>2026-12-28</lastupdated><name>Kutt Mobile</name><summary>Shorten, share and track your Kutt links from your phone</summary><desc>Kutt Mobile is an Android client for Kutt, the open source link shortener. Connect it to your own server or to kutt.to: as soon as a short link is created, it is copied and ready to paste anywhere.
+
+Create a link
+• Paste a long address, or send it from another app with Share
+• Choose the short address, domain, password or how long it stays valid
+• Add a description to find it again later
+• Share the link or its QR code
+
+Manage your links
+• Search by address, description or domain
+• Change where a link leads without changing its short address
+• See your latest list even when offline
+• Add your own domains
+
+Follow visits
+• Charts for 24 hours, 7 days, 30 days and 12 months
+• Visitors' referrers, countries, browsers and systems
+
+Your data
+• No ads and no tracking tools
+• The app only talks to the Kutt server you choose
+• Your API key is encrypted on the phone, and your password isn't stored
+
+What you need
+An account on kutt.to or on a self-hosted Kutt server (API v2). The app is available in English and French, with light and dark themes.
+
+Kutt Mobile is an independent project. It is neither published nor endorsed by the Kutt team. Kutt's server administration features are not included.
+</desc><license>MIT</license><categories>Internet</categories><category>Internet</category><web></web><source>https://github.com/neokyx/kutt-mobile</source><tracker>https://github.com/neokyx/kutt-mobile/issues</tracker><author>neokyx</author><marketversion>1.0.0</marketversion><marketvercode>5</marketvercode><package><version>1.0.0</version><versioncode>5</versioncode><apkname>io.github.neokyx.kuttmobile_5.apk</apkname><hash type="sha256">e0a9f28706341bd86983e5267342d8aa16453a1ebafc2da9e7687b2ddefd14a6</hash><size>133821</size><sdkver>26</sdkver><targetSdkVersion>36</targetSdkVersion><added>2026-12-28</added><sig>22b9a125cd85f150cec63c41f7d42888</sig><permissions>INTERNET</permissions></package></application></fdroid>
