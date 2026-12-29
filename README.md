@@ -2,6 +2,9 @@
 
 Client Android non officiel pour [Kutt](https://github.com/thedevs-network/kutt), le raccourcisseur de liens libre. Il fonctionne avec kutt.to et avec les serveurs auto-hébergés (API v2). Android 8 ou plus récent.
 
+Project:
+https://github.com/thedevs-network/kutt
+
 ## Captures d'écran
 
 | Raccourcir | Options | Visites |
